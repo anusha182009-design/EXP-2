@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | ANUSHA S | **Reg. No.:** | 26018281 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 26-11-2026 | **Batch / Section:** | 26ODJ153 |
 
 ---
 
@@ -56,7 +56,10 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+<img width="1258" height="718" alt="WhatsApp Image 2026-11-26 at 4 32 10 PM" src="https://github.com/user-attachments/assets/b62c17e2-b9bf-43c6-a5b2-e24409990fa3" />
+
+<img width="1280" height="652" alt="WhatsApp Image 2026-11-26 at 4 32 10 PM (1)" src="https://github.com/user-attachments/assets/1911744f-9600-4f51-93fa-811428a47df1" />
+
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -66,13 +69,14 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-26 at 5 15 42 PM" src="https://github.com/user-attachments/assets/da1a0bcb-4969-40f8-8a70-08e8593a5a11" />
+
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
+<img width="1920" height="1080" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/38dbead9-2536-44da-89e0-416fc230c6e6" />
 
 **Figure 3:** Virtual Lab simulation – load test
 
@@ -80,29 +84,12 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test
 
-| S. No. | Field current If (A) | Generated EMF Eg (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+<img width="1600" height="1546" alt="WhatsApp Image 2026-11-26 at 4 29 06 PM (1)" src="https://github.com/user-attachments/assets/3cb65a82-3e8e-4ffa-a1e0-3a06ad852af3" />
+
 
 ### B. Load test
 
-| S. No. | Load current IL (A) | Load voltage VL (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+<img width="1525" height="1600" alt="WhatsApp Image 2026-11-26 at 4 29 05 PM (1)" src="https://github.com/user-attachments/assets/3d1a11c3-d878-418b-af35-948807f29c03" />
 
 ## FORMULA
 
@@ -114,13 +101,15 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+<img width="1600" height="1533" alt="WhatsApp Image 2026-11-26 at 4 29 05 PM" src="https://github.com/user-attachments/assets/d10389d0-8abc-4d41-b4b4-d5c89cbf8827" />
+
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+<img width="1600" height="1314" alt="WhatsApp Image 2026-11-26 at 4 32 10 PM (2)" src="https://github.com/user-attachments/assets/132bb69b-cef8-4d0b-a7aa-b33308b3e24e" />
+
 
 **Figure 5:** Load characteristics
 
